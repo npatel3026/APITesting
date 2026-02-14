@@ -1,0 +1,9 @@
+Test Case ID,Title,Method,Endpoint,Test Data,Expected Result,Actual Result,Status
+TC-API-01,Get all users,GET,/users,N/A,"200 OK, list returned",,
+TC-API-02,Get user by valid ID,GET,/users/1,id=1,"200 OK, user data",,
+TC-API-03,Get user by invalid ID,GET,/users/9999,id=9999,404 Not Found,,
+TC-API-04,Create user valid data,POST,/users,"{""name"":""Nisha"",""email"":""nisha@test.com"",""password"":""Test@123""}",201 Created,,
+TC-API-05,Create user missing email,POST,/users,"{""name"":""Nisha"",""password"":""Test@123""}",400 Bad Request,,
+TC-API-06,Update user,PUT,/users/1,Update name,200 OK,,
+TC-API-07,Delete user valid ID,DELETE,/users/1,id=1,200 OK,,
+TC-API-08,Delete user invalid ID,DELETE,/users/9999,id=9999,404 Not Found,,
